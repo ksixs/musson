@@ -1,0 +1,1237 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#0a1720;color:#e5eef3}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><meta name="theme-color" content="#0a1720"><meta name="color-scheme" content="dark light"><script>(function(){var t="dark";try{var v=localStorage.getItem("theme");if(v==="light"||v==="dark")t=v}catch(e){}document.documentElement.setAttribute("data-theme",t)})()</script></head><body>
+<title>Муссон климат</title>
+<meta name="claude:search" content="Интернет-магазин кондиционеров для Владивостока: на главной каталог с подбором мощности по площади, в отдельных разделах опыт и фото работ, прайс на монтаж, чистку с промывкой и заправку фреоном с галочками и итогом, как работаем, контакты. Есть корзина в боковом окне. Цвета морской карты и тумана, по умолчанию тёмная тема с переключателем на светлую. Похож на сайт магазина климатической техники.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;600&family=Unbounded:wght@500;700&display=swap">
+<style>
+/* Layout: морская карта. Каждый раздел сайта открывается отдельным экраном с плавной сменой. Сетка координат и температурная шкала только на главной. */
+:root {
+  color-scheme: dark;
+  --bg: #0a1720; --surface: #112330; --ink: #e5eef3; --muted: #93a8b5; --line: #22394a; --grid: #122733;
+  --accent: #62c3e3; --accent-ink: #05202b; --warm: #f2905a; --cold: #6aa3d0; --ph: #2a3a45;
+  --font-display: 'Unbounded', 'Arial Black', system-ui, sans-serif;
+  --font-body: 'Onest', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #edf1f3; --surface: #f8fafb; --ink: #0c2332; --muted: #566b79; --line: #cdd7dd; --grid: #dde5ea;
+  --accent: #0b6b8c; --accent-ink: #ffffff; --warm: #c4501c; --cold: #4f86b3; --ph: #d1d7db;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 30; background: var(--bg);
+}
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+[id] { scroll-margin-top: 8rem; }
+
+.wrap {
+  width: 100%; max-width: 78rem; margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.mono { font-family: var(--font-mono); }
+.eyebrow {
+  font: 500 .72rem/1.4 var(--font-mono); letter-spacing: .09em;
+  text-transform: uppercase; color: var(--muted);
+}
+.muted { color: var(--muted); }
+
+h1 {
+  font: 700 clamp(1.9rem, 5.2vw + .4rem, 4rem)/1.08 var(--font-display);
+  letter-spacing: -.02em; text-wrap: balance; hyphens: auto;
+}
+h2 {
+  font: 700 clamp(1.5rem, 2.6vw + .6rem, 2.3rem)/1.15 var(--font-display);
+  letter-spacing: -.015em; text-wrap: balance;
+}
+h3 { font: 600 1.15rem/1.25 var(--font-body); }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  font: 600 .92rem/1 var(--font-body); padding: .8rem 1.15rem; border-radius: 4px;
+  border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink);
+  cursor: pointer; text-decoration: none; transition: background .2s, color .2s, border-color .2s;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--ink); filter: none; }
+.btn.sm { padding: .65rem .9rem; font-size: .85rem; }
+.btn[aria-pressed="true"] { background: transparent; color: var(--accent); }
+.icon-btn {
+  width: 2.4rem; height: 2.4rem; display: grid; place-items: center; flex: none;
+  border: 1px solid var(--line); border-radius: 4px; background: transparent; cursor: pointer;
+}
+.icon-btn:hover { border-color: var(--ink); }
+
+/* Header */
+.top {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: var(--bg); border-bottom: 1px solid var(--line);
+}
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 1.25rem; }
+.logo { order: 1; display: flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; margin: .65rem auto .65rem 0; }
+.logo svg { color: var(--accent); flex: none; }
+.logo b { font: 700 1.1rem/1 var(--font-display); letter-spacing: -.01em; }
+.logo span { font: 500 .68rem/1.2 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.pill {
+  order: 2; display: inline-flex; align-items: center; gap: .55rem; color: var(--ink); background: transparent; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 999px; padding: .4rem .5rem .4rem .9rem; margin-block: .65rem;
+  font-weight: 600; font-size: .88rem; transition: border-color .2s;
+}
+.pill:hover { border-color: var(--ink); }
+.pill b {
+  min-width: 1.6rem; height: 1.6rem; padding-inline: .3rem; display: inline-grid; place-items: center; border-radius: 999px;
+  background: var(--accent); color: var(--accent-ink); font: 600 .78rem var(--font-mono);
+}
+.back {
+  order: 1; display: inline-flex; align-items: center; gap: .55rem; margin: .65rem auto .65rem 0; padding: .5rem .95rem .5rem .75rem;
+  border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .9rem; transition: border-color .2s, color .2s;
+}
+.back:hover { border-color: var(--ink); }
+.nav { order: 3; flex: 1 0 100%; display: flex; gap: 1.4rem; overflow-x: auto; padding-bottom: .15rem; scrollbar-width: none; }
+.nav::-webkit-scrollbar { display: none; }
+.nav a {
+  color: var(--ink); text-decoration: none; font-weight: 500; font-size: .92rem; white-space: nowrap;
+  padding: .45rem 0 .6rem; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s;
+}
+.nav a:hover { color: var(--accent); }
+.nav a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
+@media (min-width: 760px) {
+  .nav { order: 2; flex: 0 1 auto; padding-bottom: 0; gap: 1.75rem; }
+  .nav a { padding-block: 1.3rem; }
+  .pill { order: 3; }
+}
+
+/* View switching */
+.view { transition: opacity .17s ease, transform .17s ease; }
+.view.leave { opacity: 0; transform: translateY(-8px); }
+.view.enter { animation: rise .38s cubic-bezier(.2, .7, .2, 1) backwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* Hero */
+.hero {
+  border-bottom: 1px solid var(--line);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 56px 56px; background-position: -1px -1px;
+}
+.hero .wrap { display: grid; gap: clamp(2rem, 4vw, 3rem); padding-block: clamp(2.5rem, 7vw, 5rem) clamp(2rem, 5vw, 3.5rem); }
+.hero-top { display: grid; gap: 1.5rem; }
+.hero-top > * { min-width: 0; }
+.hero h1 { margin-top: 1rem; }
+.lead { font-size: 1.05rem; color: var(--muted); max-width: 34rem; }
+.cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.4rem; }
+@media (min-width: 900px) {
+  .hero-top { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: end; gap: 3rem; }
+}
+
+/* Climate scale */
+.scale { --min: -30; --span: 70; display: grid; gap: .9rem; border-top: 1px solid var(--line); padding-top: 1.25rem; }
+.scale-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; }
+.plot { position: relative; padding-top: 3.2rem; }
+.mk {
+  position: absolute; top: 0; bottom: 1.9rem;
+  left: calc((var(--t) - var(--min)) / var(--span) * 100%);
+  border-left: 1px dashed var(--ink);
+}
+.mk span { position: absolute; top: 0; display: grid; line-height: 1.15; white-space: nowrap; }
+.mk.r span { left: .5rem; }
+.mk.l span { right: .5rem; text-align: right; }
+.mk b { font: 700 1.2rem var(--font-display); }
+.mk i { font: 500 .66rem var(--font-mono); font-style: normal; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.bars { display: grid; gap: .4rem; }
+.bar { position: relative; height: .8rem; }
+.bar::after {
+  content: ""; position: absolute; top: 0; bottom: 0; border-radius: 2px; background: var(--c);
+  left: calc((var(--a) - var(--min)) / var(--span) * 100%);
+  width: calc((var(--b) - var(--a)) / var(--span) * 100%);
+}
+.b1 { --c: color-mix(in srgb, var(--accent) 38%, transparent); }
+.b2 { --c: var(--accent); }
+.axis { height: .55rem; margin-top: .9rem; border-radius: 2px; background: linear-gradient(90deg, var(--cold), var(--ph) 42.86%, var(--warm)); }
+.ticks { position: relative; height: 1.5rem; margin-top: .35rem; }
+.tk {
+  position: absolute; top: 0; transform: translateX(-50%);
+  left: calc((var(--t) - var(--min)) / var(--span) * 100%);
+  font: 400 .7rem var(--font-mono); color: var(--muted);
+}
+.tk:first-child { transform: none; }
+.tk:last-child { transform: translateX(-100%); }
+.legend { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; font: 400 .76rem var(--font-mono); color: var(--muted); }
+.legend i { display: inline-block; width: .9rem; height: .5rem; margin-right: .5rem; border-radius: 1px; background: var(--c); vertical-align: middle; }
+
+/* Home index */
+.index a {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .25rem 1.5rem; padding: 1.4rem 0;
+  border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink);
+}
+.index li:first-child a { border-top: 1px solid var(--line); }
+.ix-t { font: 700 clamp(1.2rem, 2.4vw + .4rem, 1.8rem)/1.2 var(--font-display); letter-spacing: -.01em; transition: color .2s; }
+.ix-d { grid-column: 1; color: var(--muted); font-size: .95rem; max-width: 44rem; }
+.ix-go { grid-row: 1 / span 2; grid-column: 2; align-self: center; font: 500 1.6rem var(--font-mono); color: var(--accent); transition: transform .25s; }
+.index a:hover .ix-t { color: var(--accent); }
+.index a:hover .ix-go { transform: translateX(8px); }
+
+/* Sections */
+.sec { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.sec.alt { background: var(--surface); border-block: 1px solid var(--line); }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1.5rem; margin-bottom: 1.75rem; }
+
+/* Experience */
+.stats { display: grid; gap: 1.5rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
+.stat { border-top: 2px solid var(--ink); padding-top: .9rem; min-width: 0; }
+.stat b { display: block; font: 700 clamp(2rem, 4vw, 3rem)/1 var(--font-display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.stat span { display: block; margin-top: .6rem; font-size: .9rem; color: var(--muted); }
+.quality-h { margin-top: 2.5rem; }
+.quality { display: grid; gap: .9rem 2.5rem; margin-top: 1.1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.quality li { position: relative; padding-left: 1.4rem; font-size: .95rem; min-width: 0; }
+.quality li::before { content: ""; position: absolute; left: 0; top: .5em; width: .6rem; height: .6rem; background: var(--accent); border-radius: 1px; }
+.works { display: grid; gap: 1.25rem 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); }
+.works figure { min-width: 0; display: grid; gap: .55rem; }
+.works figcaption { font: 400 .76rem/1.4 var(--font-mono); color: var(--muted); }
+
+/* Picker */
+.pick {
+  display: grid; gap: 1.5rem; padding: 1.25rem; margin-bottom: 2rem;
+  border: 1px solid var(--line); background: var(--surface); border-radius: 6px;
+}
+.pick > * { min-width: 0; }
+@media (min-width: 820px) { .pick { grid-template-columns: 1.1fr 1fr; gap: 2.5rem; padding: 1.5rem 1.75rem; align-items: center; } }
+.area-row { display: flex; align-items: center; gap: 1rem; margin-top: .7rem; }
+.area-row input { flex: 1; min-width: 0; accent-color: var(--accent); }
+.area-row output { font: 700 1.4rem var(--font-display); min-width: 5.2rem; text-align: right; font-variant-numeric: tabular-nums; }
+.hint { font-size: .82rem; color: var(--muted); margin-top: .6rem; }
+.pick-res { display: grid; gap: .6rem; justify-items: start; }
+.kw { font: 700 clamp(1.5rem, 3vw, 2rem)/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
+
+/* Filters */
+.tools { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 1rem; margin-bottom: 1.5rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip {
+  border: 1px solid var(--line); background: transparent; border-radius: 999px; cursor: pointer;
+  padding: .45rem .85rem; font-size: .88rem; font-weight: 500; transition: background .2s, border-color .2s;
+}
+.chip small { font: 400 .72rem var(--font-mono); color: var(--muted); margin-left: .3rem; }
+.chip:hover { border-color: var(--ink); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chip[aria-pressed="true"] small { color: inherit; opacity: .7; }
+
+/* Cards */
+.grid {
+  display: grid; align-items: start; gap: 1.25rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr));
+}
+.card { min-width: 0; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); overflow: hidden; }
+.card.is-fit { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.ph { aspect-ratio: 1 / 1; max-width: 100%; background: var(--ph); }
+.card-body { padding: 1rem; display: grid; gap: .7rem; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; font: 500 .68rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.fit { background: var(--accent); color: var(--accent-ink); padding: .12rem .45rem; border-radius: 3px; letter-spacing: .04em; }
+.short { font-size: .92rem; color: var(--muted); }
+.tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+.tags li { font: 500 .7rem var(--font-mono); border: 1px solid var(--line); padding: .15rem .45rem; border-radius: 3px; color: var(--muted); }
+.tags li.t-warm { border-color: var(--warm); color: var(--ink); }
+.price { display: flex; align-items: baseline; gap: .4rem; margin-top: .3rem; font-variant-numeric: tabular-nums; }
+.amount { font: 700 1.7rem/1 var(--font-display); letter-spacing: -.02em; }
+.cur { font: 500 1.05rem var(--font-display); color: var(--accent); }
+.inst { font: 400 .72rem var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.actions { display: flex; gap: .5rem; }
+.actions .add { flex: 1; }
+.more svg { transition: transform .25s; }
+.card.open .more svg { transform: rotate(180deg); }
+.drawer { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
+.drawer-in { min-height: 0; overflow: hidden; visibility: hidden; transition: visibility 0s .3s; }
+.card.open .drawer { grid-template-rows: 1fr; }
+.card.open .drawer-in { visibility: visible; transition-delay: 0s; }
+.drawer-in p { font-size: .92rem; padding-top: .3rem; }
+.drawer-in dl {
+  display: grid; grid-template-columns: auto 1fr; gap: .4rem 1rem; margin-top: .9rem; padding-top: .9rem;
+  border-top: 1px solid var(--line); font-size: .85rem;
+}
+.drawer-in dt { color: var(--muted); }
+.drawer-in dd { font-variant-numeric: tabular-nums; }
+
+/* Quantity stepper */
+.qty { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); }
+.qty button { width: 2.1rem; height: 2.1rem; border: 0; background: transparent; cursor: pointer; font: 500 1.1rem var(--font-mono); color: var(--ink); }
+.qty button:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.qty output { min-width: 2.1rem; text-align: center; font: 500 .9rem var(--font-mono); font-variant-numeric: tabular-nums; }
+
+/* Services */
+.sv-layout { display: grid; gap: 1.5rem; align-items: start; margin-top: 1.25rem; }
+.sv-layout > * { min-width: 0; }
+@media (min-width: 900px) { .sv-layout { grid-template-columns: minmax(0, 1fr) 21rem; gap: 3rem; } }
+.sv-intro { color: var(--muted); max-width: 42rem; }
+.sv { margin-top: 1rem; border-top: 1px solid var(--line); }
+.svrow {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .35rem 1rem; align-items: center;
+  padding: .95rem .5rem; border-bottom: 1px solid var(--line); cursor: pointer; transition: background .2s;
+}
+.svrow:hover { background: color-mix(in srgb, var(--accent) 5%, transparent); }
+.svrow.on { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.chk {
+  appearance: none; -webkit-appearance: none; margin: 0; width: 1.4rem; height: 1.4rem; display: grid; place-content: center;
+  border: 1.5px solid var(--muted); border-radius: 3px; background: var(--bg); cursor: pointer; transition: background .15s, border-color .15s;
+}
+.chk::after {
+  content: ""; width: .72rem; height: .4rem; border-left: 2px solid var(--accent-ink); border-bottom: 2px solid var(--accent-ink);
+  transform: rotate(-45deg) translate(1px, -1px); opacity: 0;
+}
+.chk:checked { background: var(--accent); border-color: var(--accent); }
+.chk:checked::after { opacity: 1; }
+.svtxt { display: grid; gap: .15rem; cursor: pointer; min-width: 0; }
+.sn { font-weight: 600; line-height: 1.3; }
+.note { font-size: .85rem; color: var(--muted); }
+.pr { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pr .amount { font-size: 1.3rem; }
+.pr .cur { font-size: .9rem; }
+.pr small { display: block; margin-top: .2rem; font: 400 .7rem var(--font-mono); color: var(--muted); }
+.qty-wrap { grid-column: 2 / -1; display: flex; align-items: center; gap: .75rem; cursor: default; }
+.sv-sum {
+  position: sticky; bottom: calc(env(safe-area-inset-bottom, 0px) + .5rem); z-index: 5;
+  border: 1px solid var(--accent); background: var(--surface); border-radius: 6px; padding: 1rem 1.1rem; display: grid; gap: .6rem;
+}
+@media (min-width: 900px) { .sv-sum { bottom: auto; top: 9rem; padding: 1.25rem; } }
+.sum-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.sum-total { font: 700 1.6rem/1 var(--font-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.sum-n { font-size: .85rem; color: var(--muted); }
+.sum-lines { display: none; border-top: 1px solid var(--line); padding-top: .6rem; gap: .35rem; font-size: .88rem; font-variant-numeric: tabular-nums; }
+.sum-lines li { display: flex; justify-content: space-between; gap: 1rem; }
+@media (min-width: 900px) { .sum-lines { display: grid; } }
+
+/* How + districts */
+.steps { display: grid; gap: 1.75rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.steps li { border-top: 2px solid var(--ink); padding-top: .9rem; display: grid; gap: .5rem; align-content: start; min-width: 0; }
+.steps .n { font: 500 .8rem var(--font-mono); color: var(--accent); }
+.steps p { font-size: .92rem; color: var(--muted); }
+.cols { display: grid; gap: 2rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+.cols > * { min-width: 0; }
+.cols h2 + p { margin-top: 1rem; color: var(--muted); max-width: 34rem; }
+.districts { display: flex; flex-wrap: wrap; gap: .5rem; align-content: start; }
+.districts li { border: 1px solid var(--line); border-radius: 999px; padding: .4rem .85rem; font-size: .9rem; background: var(--bg); }
+
+/* Contacts */
+.row-btns { display: flex; flex-wrap: wrap; gap: .6rem; }
+.facts { display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+.facts > div { display: grid; gap: .25rem; }
+.phone { font: 700 clamp(1.3rem, 3vw, 1.7rem)/1.2 var(--font-display); color: var(--ink); text-decoration: none; letter-spacing: -.01em; }
+.facts .line { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
+.mini { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-top: 1.5rem; padding: 1rem 1.1rem; border: 1px dashed var(--line); border-radius: 6px; }
+.mini span { font-variant-numeric: tabular-nums; }
+
+footer { border-top: 1px solid var(--line); padding-block: 1.5rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1.5rem; font-size: .82rem; color: var(--muted); }
+
+/* Cart window */
+.cart { position: fixed; inset: 0; z-index: 40; }
+.cart-back { position: absolute; inset: 0; background: rgba(5, 16, 24, .55); opacity: 0; transition: opacity .25s; }
+.cart.open .cart-back { opacity: 1; }
+.cart-panel {
+  position: absolute; top: 0; right: 0; bottom: 0; width: min(28rem, 100%); display: flex; flex-direction: column;
+  background: var(--surface); border-left: 1px solid var(--line); outline: none;
+  transform: translateX(100%); transition: transform .28s cubic-bezier(.2, .7, .2, 1);
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+}
+.cart.open .cart-panel { transform: none; }
+.cart-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; border-bottom: 1px solid var(--line); }
+.cart-head h2 { font-size: 1.35rem; }
+.cart-body { flex: 1; min-height: 0; overflow-y: auto; padding: 1rem 1.25rem; display: grid; gap: 1.5rem; align-content: start; }
+.cart-foot { padding: 1rem 1.25rem; border-top: 1px solid var(--line); display: grid; gap: .75rem; }
+.cg h3 { margin-bottom: .25rem; }
+.ci { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
+.ci-main { min-width: 0; }
+.ci-main b { display: block; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.ci-main span { font: 400 .72rem/1.4 var(--font-mono); color: var(--muted); }
+.rm { width: 2rem; height: 2rem; display: grid; place-items: center; border: 0; background: transparent; cursor: pointer; color: var(--muted); border-radius: 4px; }
+.rm:hover { color: var(--ink); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.ci-line { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.ci-sum { font: 700 1rem var(--font-display); font-variant-numeric: tabular-nums; }
+.tot-line { display: flex; justify-content: space-between; gap: 1rem; font-size: .9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tot-main { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-weight: 600; }
+.tot-main b { font: 700 1.7rem/1 var(--font-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.empty { display: grid; gap: 1rem; justify-items: start; padding: 1.25rem; border: 1px dashed var(--line); border-radius: 6px; color: var(--muted); }
+
+
+/* Theme toggle */
+html.tx, html.tx * { transition: background-color .35s ease, color .35s ease, border-color .35s ease, fill .35s ease !important; }
+.theme-btn { order: 2; margin-block: .65rem; border-radius: 999px; }
+.theme-btn svg { display: block; }
+.theme-btn .i-moon { display: none; }
+:root[data-theme="light"] .theme-btn .i-sun { display: none; }
+:root[data-theme="light"] .theme-btn .i-moon { display: block; }
+
+/* Header, hero */
+.top { background: color-mix(in srgb, var(--bg) 88%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.top .wrap { column-gap: .6rem; }
+.hero {
+  background-image:
+    radial-gradient(60rem 26rem at 88% -12%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 70%),
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: auto, 56px 56px, 56px 56px;
+  background-position: 0 0, -1px -1px, -1px -1px;
+}
+@media (min-width: 760px) {
+  .top .wrap { column-gap: 1rem; }
+  .nav { column-gap: 1.75rem; }
+  .pill { order: 3; }
+  .theme-btn { order: 4; }
+}
+@media (min-width: 1280px) { .wrap { max-width: 84rem; } }
+@media (hover: hover) {
+  .card { transition: transform .25s ease, border-color .25s ease; }
+  .card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
+}
+
+/* Phones */
+@media (max-width: 420px) {
+  .logo span { display: none; }
+  .pill { padding-left: .75rem; }
+  .hero .wrap { padding-block: 2rem 1.5rem; }
+  .btn { flex: 1 1 100%; }
+  .row-btns .btn, .actions .btn { flex: 1 1 auto; }
+  .mk b { font-size: 1rem; }
+  .tk { font-size: .62rem; }
+}
+@media (max-width: 520px) { .cart-panel { width: 100%; border-left: 0; } }
+
+/* Touch */
+@media (pointer: coarse) {
+  .btn, .btn.sm, .chip { min-height: 44px; }
+  .icon-btn, .theme-btn { width: 2.75rem; height: 2.75rem; }
+  .qty button { width: 2.6rem; height: 2.6rem; }
+  .qty output { min-width: 2.4rem; }
+  .rm { width: 2.6rem; height: 2.6rem; }
+  .area-row input { height: 2rem; }
+  .nav a { padding-block: .7rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+</style>
+
+<div class="site" lang="ru">
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" id="logo" href="#home" aria-label="Муссон, на главную">
+        <svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true"><path d="M1 6c3-4 5-4 8 0s5 4 8 0 5-4 8 0M1 14c3-4 5-4 8 0s5 4 8 0 5-4 8 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <div><b>Муссон</b><br><span>климат · Владивосток</span></div>
+      </a>
+      <a class="back" id="back" href="#home" hidden>
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        На главную
+      </a>
+      <nav class="nav" id="nav" aria-label="Разделы">
+        <a href="#experience">Опыт</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#services">Прайс</a>
+        <a href="#how">Как работаем</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="icon-btn theme-btn" id="themeBtn" type="button" aria-label="Включить светлую тему" title="Сменить тему">
+        <svg class="i-sun" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.3 4.3l1.4 1.4M14.3 14.3l1.4 1.4M4.3 15.7l1.4-1.4M14.3 5.7l1.4-1.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <svg class="i-moon" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="pill" id="cartBtn" type="button" aria-haspopup="dialog" aria-label="Корзина, пусто">
+        <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3h2.5l1.8 9.2h8.4L17 6H5.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="16.2" r="1.3" fill="currentColor"/><circle cx="14" cy="16.2" r="1.3" fill="currentColor"/></svg>
+        Корзина <b id="cnt">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главная -->
+    <section class="view" data-view="home" hidden>
+      <div class="hero">
+        <div class="wrap">
+          <div class="hero-top">
+            <div>
+              <p class="eyebrow">43°07′ с. ш. · 131°54′ в. д.</p>
+              <h1>Кондиционеры для города ветров и туманов</h1>
+            </div>
+            <div>
+              <p class="lead">Больше 12 лет ставим и обслуживаем кондиционеры по всему Владивостоку. Зимние модели греют при морозе до −25 °C, летние справляются с влажной жарой августа.</p>
+              <div class="cta">
+                <a class="btn" href="#catalog">Смотреть каталог</a>
+                <a class="btn ghost" href="#services">Прайс на услуги</a>
+              </div>
+            </div>
+          </div>
+
+          <figure class="scale">
+            <div class="scale-head">
+              <span class="eyebrow">Температура за окном, °C</span>
+              <span class="eyebrow">Где работает обогрев</span>
+            </div>
+            <div class="plot">
+              <div class="mk r" style="--t:-12"><span><b>−12°</b><i>январь</i></span></div>
+              <div class="mk l" style="--t:20"><span><b>+20°</b><i>август</i></span></div>
+              <div class="bars">
+                <div class="bar b1" style="--a:-15;--b:15"></div>
+                <div class="bar b2" style="--a:-25;--b:15"></div>
+              </div>
+              <div class="axis"></div>
+              <div class="ticks" aria-hidden="true">
+                <span class="tk" style="--t:-30">−30</span>
+                <span class="tk" style="--t:-20">−20</span>
+                <span class="tk" style="--t:-10">−10</span>
+                <span class="tk" style="--t:0">0</span>
+                <span class="tk" style="--t:10">10</span>
+                <span class="tk" style="--t:20">20</span>
+                <span class="tk" style="--t:30">30</span>
+                <span class="tk" style="--t:40">40</span>
+              </div>
+            </div>
+            <div class="legend">
+              <span class="b1"><i></i>Обычный инвертор: обогрев до −15 °C</span>
+              <span class="b2"><i></i>Зимний комплект: обогрев до −25 °C</span>
+            </div>
+            <figcaption class="muted" style="font-size:.85rem">Средняя температура во Владивостоке: январь около −12 °C, август около +20 °C.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="sec" id="catalogBlock">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Каталог</h2>
+            <p class="muted">8 моделей · цены тестовые</p>
+          </div>
+
+          <div class="pick" id="pick">
+            <div>
+              <label class="eyebrow" for="area">Площадь комнаты</label>
+              <div class="area-row">
+                <input type="range" id="area" min="10" max="120" step="5" value="25">
+                <output id="areaOut" for="area">25 м²</output>
+              </div>
+              <p class="hint">Расчёт для потолков 2,7 м и одного окна. Если комната на солнечной стороне или с кухней, берите класс выше.</p>
+            </div>
+            <div class="pick-res" aria-live="polite">
+              <div class="kw" id="kw">от 2,5 кВт</div>
+              <p id="pickText"></p>
+              <button class="btn sm" id="showFit" type="button">Показать подходящие</button>
+            </div>
+          </div>
+
+          <div class="tools">
+            <div class="chips" id="chips" role="group" aria-label="Тип кондиционера"></div>
+            <button class="btn ghost sm" id="toggleAll" type="button">Развернуть все описания</button>
+          </div>
+
+          <div class="grid" id="grid"></div>
+        </div>
+      </div>
+
+      <div class="sec alt">
+        <div class="wrap">
+          <div class="sec-head"><h2>Разделы сайта</h2></div>
+          <ul class="index">
+            <li><a href="#experience"><span class="ix-t">Опыт и работы</span><span class="ix-d">12 лет в деле, фото монтажей и список того, что входит в каждую установку.</span><span class="ix-go" aria-hidden="true">→</span></a></li>
+            <li><a href="#services"><span class="ix-t">Прайс на услуги</span><span class="ix-d">Установка, чистка с промывкой, заправка фреоном. Отметьте нужное галочками, итог посчитается сам.</span><span class="ix-go" aria-hidden="true">→</span></a></li>
+            <li><a href="#how"><span class="ix-t">Как работаем</span><span class="ix-d">Четыре шага от заявки до запуска и районы, где мы работаем.</span><span class="ix-go" aria-hidden="true">→</span></a></li>
+            <li><a href="#contacts"><span class="ix-t">Контакты</span><span class="ix-d">Телефон, адрес и часы работы.</span><span class="ix-go" aria-hidden="true">→</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Опыт -->
+    <section class="view" data-view="experience" hidden>
+      <div class="sec">
+        <div class="wrap">
+          <div class="sec-head"><h2>Опыт и качество работ</h2></div>
+          <div class="stats">
+            <div class="stat"><b>12+</b><span>лет ставим и обслуживаем кондиционеры во Владивостоке</span></div>
+            <div class="stat"><b>5&nbsp;000+</b><span>установленных систем: квартиры, дома, офисы, кафе</span></div>
+            <div class="stat"><b>15</b><span>мастеров в штате, включая бригаду для высотных работ</span></div>
+            <div class="stat"><b>3 года</b><span>гарантии на монтаж</span></div>
+          </div>
+          <h3 class="quality-h">Что входит в каждый монтаж</h3>
+          <ul class="quality">
+            <li>Вакуумирование трассы перед запуском, чтобы в контуре не было воздуха и влаги</li>
+            <li>Медная труба в теплоизоляции, развальцовка по стандарту</li>
+            <li>Проверка на герметичность азотом</li>
+            <li>Дренаж с уклоном, без луж и наледи на фасаде</li>
+            <li>Штробление с пылесосом, без пыли в квартире</li>
+            <li>Фотоотчёт, акт и гарантийный талон на руки</li>
+          </ul>
+        </div>
+      </div>
+      <div class="sec alt">
+        <div class="wrap">
+          <div class="sec-head"><h2>Наши монтажи</h2><p class="muted">фото пока заглушки</p></div>
+          <div class="works">
+            <figure><div class="ph" role="img" aria-label="Место для фото: спальня, Снеговая Падь"></div><figcaption>Спальня · Снеговая Падь</figcaption></figure>
+            <figure><div class="ph" role="img" aria-label="Место для фото: студия, Центр"></div><figcaption>Студия · Центр</figcaption></figure>
+            <figure><div class="ph" role="img" aria-label="Место для фото: дом, Патрокл"></div><figcaption>Дом · Патрокл</figcaption></figure>
+            <figure><div class="ph" role="img" aria-label="Место для фото: офис, Первая Речка"></div><figcaption>Офис · Первая Речка</figcaption></figure>
+            <figure><div class="ph" role="img" aria-label="Место для фото: кафе, Эгершельд"></div><figcaption>Кафе · Эгершельд</figcaption></figure>
+            <figure><div class="ph" role="img" aria-label="Место для фото: высотный монтаж, Баляева"></div><figcaption>14 этаж, высотный монтаж · Баляева</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Прайс -->
+    <section class="view" data-view="services" hidden>
+      <div class="sec">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Услуги и прайс</h2>
+            <p class="muted">цены тестовые</p>
+          </div>
+          <div class="chips" id="svTabs" role="group" aria-label="Раздел прайса"></div>
+          <div class="sv-layout">
+            <div>
+              <p class="sv-intro" id="svIntro"></p>
+              <ul class="sv" id="svList"></ul>
+              <p class="hint">Отметьте галочками, что нужно сделать. Для каждой услуги можно указать количество. Точную стоимость называем после замера, фреон считается по фактическому расходу.</p>
+            </div>
+            <aside class="sv-sum" aria-label="Итог по услугам">
+              <div class="sum-top"><span class="eyebrow">Итого по услугам</span><b class="sum-total" id="svTotal">0 ₽</b></div>
+              <p class="sum-n" id="svCount"></p>
+              <ul class="sum-lines" id="svLines"></ul>
+              <div class="row-btns">
+                <button class="btn sm" id="svOpenCart" type="button">Открыть корзину</button>
+                <button class="btn ghost sm" id="svReset" type="button">Сбросить</button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как работаем -->
+    <section class="view" data-view="how" hidden>
+      <div class="sec">
+        <div class="wrap">
+          <div class="sec-head"><h2>Как мы работаем</h2></div>
+          <ol class="steps">
+            <li><span class="n">01</span><h3>Заявка</h3><p>Расскажите, какая комната и сколько в ней окон. Подберём модель и назовём срок.</p></li>
+            <li><span class="n">02</span><h3>Замер</h3><p>Мастер приезжает на объект, смотрит трассу и место под наружный блок.</p></li>
+            <li><span class="n">03</span><h3>Монтаж</h3><p>Ставим за один выезд: блоки, трасса, дренаж. Мусор увозим с собой.</p></li>
+            <li><span class="n">04</span><h3>Запуск</h3><p>Показываем пульт, оформляем гарантию и напоминаем про весеннюю чистку.</p></li>
+          </ol>
+        </div>
+      </div>
+      <div class="sec alt">
+        <div class="wrap cols">
+          <div>
+            <h2>Работаем по всему Владивостоку</h2>
+            <p>На сопках и в новостройках у нас есть оборудование для высотных работ: наружный блок можно установить на любом этаже и на любом фасаде.</p>
+          </div>
+          <ul class="districts" aria-label="Районы">
+            <li>Центр</li><li>Первая Речка</li><li>Вторая Речка</li><li>Эгершельд</li><li>Снеговая Падь</li><li>Баляева</li>
+            <li>Чайка</li><li>Садгород</li><li>Тихая</li><li>Патрокл</li><li>Океанская</li><li>Русский остров</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="view" data-view="contacts" hidden>
+      <div class="sec">
+        <div class="wrap">
+          <div class="sec-head"><h2>Контакты</h2></div>
+          <div class="facts">
+            <div>
+              <span class="eyebrow">Телефон</span>
+              <div class="line">
+                <a class="phone" id="phone" href="tel:+74230000000">+7 (423) 000-00-00</a>
+                <button class="btn ghost sm" id="copyPhone" type="button">Скопировать</button>
+              </div>
+            </div>
+            <div><span class="eyebrow">Адрес</span><span>г. Владивосток, ул. Светланская, 0 (тестовый адрес)</span></div>
+            <div><span class="eyebrow">Часы работы</span><span>Ежедневно, 9:00–20:00</span></div>
+          </div>
+          <div class="mini">
+            <span id="miniText"></span>
+            <button class="btn sm" id="miniOpen" type="button">Открыть корзину</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Муссон, Владивосток</span>
+      <span>Демо-версия: цены, описания и фото пока заглушки.</span>
+    </div>
+  </footer>
+
+  <!-- Корзина -->
+  <div class="cart" id="cart" hidden>
+    <div class="cart-back" data-close></div>
+    <aside class="cart-panel" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="cartTitle" tabindex="-1">
+      <div class="cart-head">
+        <h2 id="cartTitle">Корзина</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Закрыть корзину">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="cart-body" id="cartBody"></div>
+      <div class="cart-foot" id="cartFoot" hidden></div>
+    </aside>
+  </div>
+</div>
+
+<script>
+(function () {
+  var rub = function (n) { return new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 0 }).format(n); };
+  var dec = function (n) { return n.toLocaleString('ru-RU', { minimumFractionDigits: 1, maximumFractionDigits: 1 }); };
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---------- Данные ---------- */
+  var CATS = [
+    ['all', 'Все'], ['wall', 'Настенные'], ['winter', 'Зимние'],
+    ['multi', 'Мульти-сплит'], ['duct', 'Канальные и колонные'], ['mobile', 'Мобильные']
+  ];
+
+  // Цены тестовые: 1–8. Замените число в поле price на реальную цену в рублях.
+  var P = [
+    { id: 'b07', name: 'Бухта 07', cat: 'wall', type: 'Настенный', area: 20, kw: 2.1, btu: 7000, eff: 'A++', noise: 21, warranty: '3 года', price: 1,
+      short: 'Тихий инвертор для спальни или детской.',
+      desc: 'Компактный настенный блок с инверторным компрессором. Плавно выходит на нужную температуру и не включается рывками. Ночной режим приглушает подсветку и снижает шум.',
+      tags: ['Инвертор', 'Wi-Fi'] },
+    { id: 'b09', name: 'Бухта 09', cat: 'wall', type: 'Настенный', area: 25, kw: 2.6, btu: 9000, eff: 'A++', noise: 22, warranty: '3 года', price: 2,
+      short: 'Универсальный выбор для комнаты до 25 м².',
+      desc: 'Самая ходовая мощность для квартиры. Быстро охлаждает в июльскую влажность, осушает воздух в туманные дни. Фильтр тонкой очистки в комплекте.',
+      tags: ['Инвертор', 'Осушение'] },
+    { id: 'b12', name: 'Бухта 12', cat: 'wall', type: 'Настенный', area: 35, kw: 3.5, btu: 12000, eff: 'A++', noise: 24, warranty: '3 года', price: 3,
+      short: 'Для гостиной и студии с кухней.',
+      desc: 'Хватает на большую комнату или студию. Управление со смартфона, таймер и режим «Турбо» для самых жарких дней.',
+      tags: ['Инвертор', 'Wi-Fi', 'Турбо'] },
+    { id: 's12', name: 'Сопка Тепло −25', cat: 'winter', type: 'Зимний комплект', area: 35, kw: 3.5, btu: 12000, eff: 'A+++', noise: 24, warranty: '3 года', price: 4,
+      short: 'Греет при морозе и ветре до −25 °C.',
+      desc: 'Для квартир, где батареи не справляются с январским ветром. Подогрев поддона и компрессора не даёт наружному блоку обмерзнуть. Летом работает на охлаждение.',
+      tags: ['Обогрев до −25 °C', 'Подогрев поддона'], warm: true },
+    { id: 'm2', name: 'Мыс Мульти 2×09', cat: 'multi', type: 'Мульти-сплит', area: 50, kw: 5.3, btu: 18000, eff: 'A++', noise: 22, warranty: '3 года', price: 5,
+      short: 'Два внутренних блока и один наружный.',
+      desc: 'Один блок на фасаде вместо двух. Спальня и гостиная получают свою температуру. Удобно, когда на стене мало места под наружные блоки.',
+      tags: ['2 комнаты', 'Инвертор'] },
+    { id: 'd24', name: 'Тайфун Канал 24', cat: 'duct', type: 'Канальный', area: 70, kw: 7.0, btu: 24000, eff: 'A+', noise: 33, warranty: '3 года', price: 6,
+      short: 'Скрытый монтаж для дома и офиса.',
+      desc: 'Блок прячется над потолком, в комнатах видны только решётки. Подходит для нескольких помещений по воздуховодам и для домов на склонах.',
+      tags: ['Скрытый монтаж', 'Несколько комнат'] },
+    { id: 'c48', name: 'Туман Колонна 48', cat: 'duct', type: 'Колонный', area: 150, kw: 14.0, btu: 48000, eff: 'A', noise: 42, warranty: '2 года', price: 7,
+      short: 'Для зала, магазина или кафе.',
+      desc: 'Напольный колонный кондиционер для большого помещения. Мощный поток воздуха, пульт, таймер и вход для подключения к общей автоматике.',
+      tags: ['Колонный', 'Для бизнеса'] },
+    { id: 'mob', name: 'Амур Мобильный 09', cat: 'mobile', type: 'Мобильный', area: 25, kw: 2.6, btu: 9000, eff: 'A', noise: 52, warranty: '1 год', price: 8,
+      short: 'Без монтажа: поставил и включил.',
+      desc: 'Выведите рукав в окно и пользуйтесь. Подойдёт для съёмной квартиры, дачи или как временное решение, пока готовится основной монтаж.',
+      tags: ['Без монтажа', 'Рукав в окно'] }
+  ];
+  var PM = {};
+  P.forEach(function (p) { PM[p.id] = p; });
+
+  // Прайс услуг: [название, пояснение, цена в рублях, единица]. Цены тестовые: 1–20.
+  var SV = [
+    { key: 'install', title: 'Установка',
+      intro: 'Монтаж под ключ: блоки, трасса, дренаж, запуск и проверка.',
+      rows: [
+        ['Монтаж настенного кондиционера 07–12', 'Мощность до 3,5 кВт, трасса до 5 м', 1, 'за комплект'],
+        ['Монтаж настенного кондиционера 18–24', 'Мощность 5–7 кВт, трасса до 5 м', 2, 'за комплект'],
+        ['Дополнительный метр трассы', 'Медь, изоляция, кабель, дренаж', 3, 'за 1 м'],
+        ['Штроба в бетоне', 'Работаем с пылесосом, без пыли в комнате', 4, 'за 1 м'],
+        ['Высотный монтаж наружного блока', 'Бригада с оборудованием, любой этаж и фасад', 5, 'за блок'],
+        ['Монтаж мульти-сплит системы', 'Один наружный и несколько внутренних блоков', 6, 'за внутренний блок'],
+        ['Монтаж канального или колонного кондиционера', 'Выезд на замер включён', 7, 'за блок'],
+        ['Демонтаж кондиционера', 'Откачка фреона и снятие блоков', 8, 'за комплект']
+      ] },
+    { key: 'clean', title: 'Чистка и промывка',
+      intro: 'Раз в год кондиционеру нужна чистка: так он лучше охлаждает, меньше шумит и не пахнет.',
+      rows: [
+        ['Чистка и промывка внутреннего блока', 'Мойка теплообменника, вентилятора и поддона', 9, 'за блок'],
+        ['Чистка и промывка наружного блока', 'Мойка радиатора под давлением, проверка вентилятора', 10, 'за блок'],
+        ['Комплексное обслуживание', 'Оба блока, дренаж, проверка давления и тока', 11, 'за комплект'],
+        ['Продувка дренажа', 'Если из внутреннего блока течёт вода', 12, 'за комплект'],
+        ['Антибактериальная обработка', 'Против запаха и плесени', 13, 'за блок'],
+        ['Замена фильтров', 'Работа мастера, фильтры отдельно', 14, 'за блок']
+      ] },
+    { key: 'freon', title: 'Заправка фреоном',
+      intro: 'Фреон, или хладагент, охлаждает воздух. Если кондиционер стал плохо холодить, чаще всего он вытек через течь.',
+      rows: [
+        ['Диагностика утечки фреона', 'Проверка азотом и течеискателем', 15, 'за систему'],
+        ['Вакуумирование контура', 'Удаляем воздух и влагу перед заправкой', 16, 'за систему'],
+        ['Заправка фреоном R32', 'Взвешиваем на весах, платите за фактический расход', 17, 'за 100 г'],
+        ['Заправка фреоном R410A', 'Взвешиваем на весах, платите за фактический расход', 18, 'за 100 г'],
+        ['Пайка места утечки', 'Устраняем течь в трассе или в блоке', 19, 'за место'],
+        ['Полная заправка после ремонта', 'Вакуум, заправка и проверка работы', 20, 'за систему']
+      ] }
+  ];
+  var SM = {};
+  SV.forEach(function (s) {
+    s.rows = s.rows.map(function (r, i) {
+      var o = { id: s.key.charAt(0) + (i + 1), cat: s.key, tab: s.title, name: r[0], note: r[1], price: r[2], unit: r[3] };
+      SM[o.id] = o;
+      return o;
+    });
+  });
+
+  var CL = [['07', 2.1, 7000], ['09', 2.6, 9000], ['12', 3.5, 12000], ['18', 5.3, 18000], ['24', 7.0, 24000], ['36', 10.5, 36000], ['48', 14, 48000]];
+
+  /* ---------- Состояние ---------- */
+  var cart = []; // { key: 'p:b07' | 's:i1', qty }
+  var state = { filter: 'all', areaTouched: false, svKey: 'install' };
+
+  var grid = $('grid'), chipsEl = $('chips'), toggleAllBtn = $('toggleAll'), areaEl = $('area');
+  var svTabs = $('svTabs'), svList = $('svList'), svIntro = $('svIntro');
+  var cartEl = $('cart'), cartPanel = $('cartPanel'), cartBody = $('cartBody'), cartFoot = $('cartFoot'), cartBtn = $('cartBtn'), cnt = $('cnt');
+
+  function find(key) { for (var i = 0; i < cart.length; i++) if (cart[i].key === key) return cart[i]; return null; }
+  function lineInfo(key) {
+    if (key.charAt(0) === 'p') {
+      var p = PM[key.slice(2)];
+      return { kind: 'p', name: p.name, meta: p.type, unit: 'за шт.', price: p.price };
+    }
+    var s = SM[key.slice(2)];
+    return { kind: 's', name: s.name, meta: s.tab, unit: s.unit, price: s.price, cat: s.cat };
+  }
+  function totals() {
+    var t = { p: 0, s: 0, n: 0, pL: 0, sL: 0, byTab: { install: 0, clean: 0, freon: 0 } };
+    cart.forEach(function (c) {
+      var i = lineInfo(c.key), sum = i.price * c.qty;
+      t.n += c.qty;
+      if (i.kind === 'p') { t.p += sum; t.pL++; } else { t.s += sum; t.sL++; t.byTab[i.cat] += sum; }
+    });
+    t.all = t.p + t.s;
+    return t;
+  }
+  function addItem(key) { if (!find(key)) cart.push({ key: key, qty: 1 }); sync(); }
+  function removeItem(key) { cart = cart.filter(function (c) { return c.key !== key; }); sync(); }
+  function setQty(key, q) { var it = find(key); if (!it) return; it.qty = Math.max(1, Math.min(99, q)); sync(); }
+
+  /* ---------- Каталог ---------- */
+  var chevron = '<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  function cardHtml(p) {
+    var tags = p.tags.map(function (t, i) { return '<li' + (p.warm && i === 0 ? ' class="t-warm"' : '') + '>' + t + '</li>'; }).join('');
+    var specs = [
+      ['Площадь', 'до ' + p.area + ' м²'],
+      ['Мощность', dec(p.kw) + ' кВт · ' + rub(p.btu) + ' BTU'],
+      ['Энергокласс', p.eff],
+      ['Шум', 'от ' + p.noise + ' дБ'],
+      ['Гарантия', p.warranty]
+    ].map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + r[1] + '</dd>'; }).join('');
+    var inst = p.price >= 1200 ? '<div class="inst">Рассрочка: ' + rub(Math.round(p.price / 12)) + ' ₽/мес × 12</div>' : '';
+    return '' +
+      '<article class="card" data-id="' + p.id + '" data-cat="' + p.cat + '">' +
+        '<div class="ph" role="img" aria-label="Место для фото: ' + p.name + '"></div>' +
+        '<div class="card-body">' +
+          '<div class="meta"><span>' + p.type + '</span><span class="fit" hidden></span></div>' +
+          '<h3>' + p.name + '</h3>' +
+          '<p class="short">' + p.short + '</p>' +
+          '<ul class="tags">' + tags + '</ul>' +
+          '<div><div class="price"><span class="amount">' + rub(p.price) + '</span><span class="cur">₽</span></div>' + inst + '</div>' +
+          '<div class="actions">' +
+            '<button class="btn add" type="button" aria-pressed="false">В корзину</button>' +
+            '<button class="btn ghost more" type="button" aria-expanded="false" aria-controls="d-' + p.id + '"><span>Описание</span>' + chevron + '</button>' +
+          '</div>' +
+          '<div class="drawer" id="d-' + p.id + '"><div class="drawer-in"><p>' + p.desc + '</p><dl>' + specs + '</dl></div></div>' +
+        '</div>' +
+      '</article>';
+  }
+
+  grid.innerHTML = P.map(cardHtml).join('');
+  chipsEl.innerHTML = CATS.map(function (c) {
+    var n = c[0] === 'all' ? P.length : P.filter(function (p) { return p.cat === c[0]; }).length;
+    return '<button class="chip" type="button" data-cat="' + c[0] + '" aria-pressed="' + (c[0] === 'all') + '">' + c[1] + '<small>' + n + '</small></button>';
+  }).join('');
+
+  function cards() { return Array.prototype.slice.call(grid.children); }
+  function visibleCards() { return cards().filter(function (c) { return !c.hidden; }); }
+
+  function syncToggleAll() {
+    var v = visibleCards();
+    var allOpen = v.length > 0 && v.every(function (c) { return c.classList.contains('open'); });
+    toggleAllBtn.textContent = allOpen ? 'Свернуть все описания' : 'Развернуть все описания';
+  }
+  function setOpen(card, open) {
+    card.classList.toggle('open', open);
+    card.querySelector('.more').setAttribute('aria-expanded', String(open));
+  }
+  function applyFilter() {
+    cards().forEach(function (c) { c.hidden = state.filter !== 'all' && c.dataset.cat !== state.filter; });
+    Array.prototype.forEach.call(chipsEl.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.cat === state.filter)); });
+    syncToggleAll();
+  }
+  function syncCatalog() {
+    cards().forEach(function (c) {
+      var on = !!find('p:' + c.dataset.id);
+      var b = c.querySelector('.add');
+      b.setAttribute('aria-pressed', String(on));
+      b.textContent = on ? 'В корзине ✓' : 'В корзину';
+    });
+  }
+
+  chipsEl.addEventListener('click', function (e) {
+    var b = e.target.closest('.chip');
+    if (!b) return;
+    state.filter = b.dataset.cat;
+    applyFilter();
+  });
+  toggleAllBtn.addEventListener('click', function () {
+    var v = visibleCards();
+    var allOpen = v.every(function (c) { return c.classList.contains('open'); });
+    v.forEach(function (c) { setOpen(c, !allOpen); });
+    syncToggleAll();
+  });
+  grid.addEventListener('click', function (e) {
+    var card = e.target.closest('.card');
+    if (!card) return;
+    if (e.target.closest('.more')) {
+      setOpen(card, !card.classList.contains('open'));
+      syncToggleAll();
+    } else if (e.target.closest('.add')) {
+      var key = 'p:' + card.dataset.id;
+      if (find(key)) removeItem(key); else addItem(key);
+    }
+  });
+
+  /* Подбор по площади */
+  function fitIds(a) {
+    var f = P.filter(function (p) { return p.area >= a && p.area <= a + 25; });
+    if (!f.length) {
+      f = P.filter(function (p) { return p.area >= a; }).sort(function (x, y) { return x.area - y.area; }).slice(0, 1);
+    }
+    return f.map(function (p) { return p.id; });
+  }
+  function updatePick() {
+    var a = +areaEl.value;
+    var need = a / 10;
+    var cls = CL.filter(function (c) { return c[1] >= need; })[0] || CL[CL.length - 1];
+    var ids = fitIds(a);
+    $('areaOut').textContent = a + ' м²';
+    $('kw').textContent = 'от ' + dec(need) + ' кВт';
+    $('pickText').textContent = 'Это класс ' + cls[0] + ', около ' + rub(cls[2]) + ' BTU. Подходящих моделей в каталоге: ' + ids.length + '.';
+    cards().forEach(function (c) {
+      var on = state.areaTouched && ids.indexOf(c.dataset.id) >= 0;
+      c.classList.toggle('is-fit', on);
+      var f = c.querySelector('.fit');
+      f.hidden = !on;
+      f.textContent = 'Подходит для ' + a + ' м²';
+    });
+  }
+  areaEl.addEventListener('input', function () { state.areaTouched = true; updatePick(); });
+  $('showFit').addEventListener('click', function () {
+    state.areaTouched = true; state.filter = 'all';
+    applyFilter(); updatePick();
+    grid.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  /* ---------- Прайс ---------- */
+  var qtyHtml = '<span class="eyebrow">Количество</span><div class="qty"><button type="button" data-act="dec" aria-label="Меньше">−</button><output>1</output><button type="button" data-act="inc" aria-label="Больше">+</button></div>';
+
+  function showService(key) {
+    state.svKey = key;
+    var s = SV.filter(function (x) { return x.key === key; })[0];
+    svIntro.textContent = s.intro;
+    svList.innerHTML = s.rows.map(function (r) {
+      return '<li class="svrow" data-id="' + r.id + '">' +
+        '<input class="chk" type="checkbox" id="chk-' + r.id + '">' +
+        '<label class="svtxt" for="chk-' + r.id + '"><span class="sn">' + r.name + '</span><span class="note">' + r.note + '</span></label>' +
+        '<div class="pr"><span class="amount">' + rub(r.price) + '</span> <span class="cur">₽</span><small>' + r.unit + '</small></div>' +
+        '<div class="qty-wrap" hidden>' + qtyHtml + '</div>' +
+      '</li>';
+    }).join('');
+    Array.prototype.forEach.call(svTabs.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.key === key)); });
+    syncServices();
+  }
+  svTabs.innerHTML = SV.map(function (s) {
+    return '<button class="chip" type="button" data-key="' + s.key + '" aria-pressed="false">' + s.title + '</button>';
+  }).join('');
+  svTabs.addEventListener('click', function (e) {
+    var b = e.target.closest('.chip');
+    if (b) showService(b.dataset.key);
+  });
+
+  function syncServices() {
+    Array.prototype.forEach.call(svList.children, function (li) {
+      var it = find('s:' + li.dataset.id);
+      li.classList.toggle('on', !!it);
+      li.querySelector('.chk').checked = !!it;
+      var w = li.querySelector('.qty-wrap');
+      w.hidden = !it;
+      if (it) w.querySelector('output').textContent = it.qty;
+    });
+  }
+  svList.addEventListener('change', function (e) {
+    var chk = e.target.closest('.chk');
+    if (!chk) return;
+    var key = 's:' + chk.closest('.svrow').dataset.id;
+    if (chk.checked) addItem(key); else removeItem(key);
+  });
+  svList.addEventListener('click', function (e) {
+    var li = e.target.closest('.svrow');
+    if (!li) return;
+    var key = 's:' + li.dataset.id;
+    var act = e.target.closest('[data-act]');
+    if (act) {
+      var it = find(key);
+      if (it) setQty(key, it.qty + (act.dataset.act === 'inc' ? 1 : -1));
+      return;
+    }
+    if (!e.target.closest('input, label, .qty-wrap')) li.querySelector('.chk').click();
+  });
+
+  function renderSummary(t) {
+    $('svTotal').textContent = rub(t.s) + ' ₽';
+    $('svCount').textContent = t.sL ? 'Выбрано услуг: ' + t.sL : 'Отметьте услуги галочками, и здесь появится итог.';
+    $('svLines').innerHTML = SV.map(function (s) {
+      return '<li><span>' + s.title + '</span><span>' + rub(t.byTab[s.key]) + ' ₽</span></li>';
+    }).join('');
+  }
+  $('svReset').addEventListener('click', function () {
+    cart = cart.filter(function (c) { return c.key.charAt(0) !== 's'; });
+    sync();
+  });
+  $('svOpenCart').addEventListener('click', function () { openCart(cartBtn); });
+  $('miniOpen').addEventListener('click', function () { openCart($('miniOpen')); });
+
+  function renderMini(t) {
+    $('miniText').textContent = t.n ? 'В корзине ' + t.n + ' шт. на ' + rub(t.all) + ' ₽' : 'Корзина пока пустая';
+  }
+
+  /* ---------- Корзина ---------- */
+  var xIcon = '<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+
+  function itemHtml(c) {
+    var i = lineInfo(c.key);
+    return '<li class="ci" data-key="' + c.key + '">' +
+      '<div class="ci-main"><b>' + i.name + '</b><span>' + i.meta + ' · ' + rub(i.price) + ' ₽ ' + i.unit + '</span></div>' +
+      '<button class="rm" type="button" aria-label="Убрать: ' + i.name + '">' + xIcon + '</button>' +
+      '<div class="ci-line"><div class="qty"><button type="button" data-act="dec" aria-label="Меньше">−</button><output>' + c.qty + '</output><button type="button" data-act="inc" aria-label="Больше">+</button></div>' +
+      '<span class="ci-sum">' + rub(i.price * c.qty) + ' ₽</span></div>' +
+    '</li>';
+  }
+
+  function renderCart(t) {
+    t = t || totals();
+    var fk = null, fact = null, fa = document.activeElement;
+    if (fa && cartBody.contains(fa)) {
+      var li = fa.closest('[data-key]');
+      if (li) { fk = li.dataset.key; fact = fa.dataset.act || 'rm'; }
+    }
+    if (!cart.length) {
+      cartBody.innerHTML = '<div class="empty"><p>В корзине пока ничего нет. Добавьте кондиционеры из каталога или отметьте услуги в прайсе.</p>' +
+        '<div class="row-btns"><button class="btn sm" type="button" data-go="catalog">В каталог</button><button class="btn ghost sm" type="button" data-go="services">К прайсу</button></div></div>';
+      cartFoot.innerHTML = ''; cartFoot.hidden = true;
+      if (fk) cartPanel.focus();
+      return;
+    }
+    var html = '';
+    [['p', 'Кондиционеры'], ['s', 'Услуги']].forEach(function (g) {
+      var items = cart.filter(function (c) { return c.key.charAt(0) === g[0]; });
+      if (!items.length) return;
+      html += '<section class="cg"><h3 class="eyebrow">' + g[1] + '</h3><ul>' + items.map(itemHtml).join('') + '</ul></section>';
+    });
+    cartBody.innerHTML = html;
+    cartFoot.hidden = false;
+    cartFoot.innerHTML =
+      (t.pL ? '<div class="tot-line"><span>Кондиционеры</span><span>' + rub(t.p) + ' ₽</span></div>' : '') +
+      (t.sL ? '<div class="tot-line"><span>Услуги</span><span>' + rub(t.s) + ' ₽</span></div>' : '') +
+      '<div class="tot-main"><span>Итого</span><b>' + rub(t.all) + ' ₽</b></div>' +
+      '<div class="row-btns"><button class="btn sm" id="copyCart" type="button">Скопировать список</button><button class="btn ghost sm" id="clearCart" type="button">Очистить</button></div>';
+    if (fk) {
+      var el = cartBody.querySelector('[data-key="' + fk + '"] ' + (fact === 'rm' ? '.rm' : '[data-act="' + fact + '"]'));
+      if (el) el.focus(); else cartPanel.focus();
+    }
+  }
+
+  var cartTimer = null, lastFocus = null;
+  function openCart(opener) {
+    lastFocus = opener || document.activeElement;
+    clearTimeout(cartTimer);
+    cartEl.hidden = false;
+    renderCart();
+    document.documentElement.style.overflow = 'hidden';
+    requestAnimationFrame(function () { cartEl.classList.add('open'); });
+    cartPanel.focus();
+  }
+  function closeCart() {
+    if (cartEl.hidden) return;
+    cartEl.classList.remove('open');
+    document.documentElement.style.overflow = '';
+    clearTimeout(cartTimer);
+    cartTimer = setTimeout(function () { cartEl.hidden = true; }, reduced ? 0 : 280);
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  cartBtn.addEventListener('click', function () { openCart(cartBtn); });
+  cartEl.addEventListener('click', function (e) {
+    if (e.target.closest('[data-close]')) closeCart();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (cartEl.hidden) return;
+    if (e.key === 'Escape') { closeCart(); return; }
+    if (e.key === 'Tab') {
+      var f = Array.prototype.slice.call(cartPanel.querySelectorAll('button, [href], input')).filter(function (el) { return !el.disabled && el.offsetParent !== null; });
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && (document.activeElement === first || document.activeElement === cartPanel)) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  cartBody.addEventListener('click', function (e) {
+    var go = e.target.closest('[data-go]');
+    if (go) { closeCart(); navigate(go.dataset.go); return; }
+    var li = e.target.closest('.ci');
+    if (!li) return;
+    var key = li.dataset.key;
+    if (e.target.closest('.rm')) { removeItem(key); return; }
+    var act = e.target.closest('[data-act]');
+    if (act) {
+      var it = find(key);
+      if (it) setQty(key, it.qty + (act.dataset.act === 'inc' ? 1 : -1));
+    }
+  });
+  cartFoot.addEventListener('click', function (e) {
+    if (e.target.id === 'clearCart') { cart = []; sync(); }
+    if (e.target.id === 'copyCart') {
+      var text = cart.map(function (c) {
+        var i = lineInfo(c.key);
+        return i.name + ' × ' + c.qty + ' — ' + rub(i.price * c.qty) + ' ₽';
+      }).join('\n') + '\nИтого: ' + rub(totals().all) + ' ₽';
+      copyText(text, cartBody, e.target, 'Скопировано');
+    }
+  });
+
+  /* ---------- Копирование ---------- */
+  function selectNode(node) {
+    try {
+      var r = document.createRange(); r.selectNodeContents(node);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    } catch (e) {}
+  }
+  function copyText(text, node, btn, okLabel) {
+    var old = btn.textContent;
+    function done(ok) {
+      if (!ok) selectNode(node);
+      btn.textContent = ok ? okLabel : 'Выделено, скопируйте вручную';
+      setTimeout(function () { btn.textContent = old; }, 1800);
+    }
+    try {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    } catch (e) { done(false); }
+  }
+  $('copyPhone').addEventListener('click', function (e) {
+    copyText('+7 (423) 000-00-00', $('phone'), e.target, 'Скопировано');
+  });
+
+  /* ---------- Общая синхронизация ---------- */
+  function sync() {
+    var t = totals();
+    cnt.textContent = t.n;
+    cartBtn.setAttribute('aria-label', t.n ? 'Корзина, позиций: ' + t.n : 'Корзина, пусто');
+    syncCatalog();
+    syncServices();
+    renderSummary(t);
+    renderMini(t);
+    if (!cartEl.hidden) renderCart(t);
+  }
+
+  /* ---------- Разделы со сменой ---------- */
+  var VIEWS = {};
+  Array.prototype.forEach.call(document.querySelectorAll('.view'), function (v) { VIEWS[v.dataset.view] = v; });
+  var navLinks = Array.prototype.slice.call($('nav').querySelectorAll('a'));
+  var logo = $('logo'), back = $('back');
+  var current = null, timer = null;
+
+  function behavior() { return reduced ? 'auto' : 'smooth'; }
+  function scrollTop() { window.scrollTo({ top: 0, behavior: behavior() }); }
+  function scrollToEl(el) { el.scrollIntoView({ behavior: behavior(), block: 'start' }); }
+  function goTo(name) { if (name === 'catalog') scrollToEl($('catalogBlock')); else scrollTop(); }
+  function currentHash() { return location.hash.replace('#', '') || 'home'; }
+  function navigate(name) { if (currentHash() === name) goTo(name); else location.hash = name; }
+
+  function settle() {
+    clearTimeout(timer); timer = null;
+    Object.keys(VIEWS).forEach(function (k) {
+      VIEWS[k].classList.remove('leave');
+      VIEWS[k].hidden = k !== current;
+    });
+  }
+  function show(name, target) {
+    if (!VIEWS[name]) name = 'home';
+    if (name === current) { if (target) scrollToEl(target); else scrollTop(); return; }
+    var prev = current;
+    settle();
+    current = name;
+    logo.hidden = name !== 'home';
+    back.hidden = name === 'home';
+    if (!target) scrollTop();
+    function go() {
+      timer = null;
+      Object.keys(VIEWS).forEach(function (k) { VIEWS[k].classList.remove('leave'); VIEWS[k].hidden = k !== current; });
+      var n = VIEWS[current];
+      n.classList.remove('enter');
+      void n.offsetWidth;
+      n.classList.add('enter');
+      if (target) scrollToEl(target);
+    }
+    if (prev && !reduced) { VIEWS[prev].classList.add('leave'); timer = setTimeout(go, 170); } else go();
+  }
+  function route() {
+    var h = currentHash();
+    navLinks.forEach(function (a) {
+      if (a.getAttribute('href') === '#' + h) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    if (h === 'catalog') show('home', $('catalogBlock')); else show(h);
+  }
+  window.addEventListener('hashchange', route);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var h = a.getAttribute('href').slice(1);
+    if (h === currentHash()) { e.preventDefault(); goTo(h); }
+  });
+
+  /* ---------- Тема ---------- */
+  var root = document.documentElement, themeBtn = $('themeBtn');
+  var metaTheme = document.querySelector('meta[name="theme-color"]');
+  function applyTheme(t, save) {
+    root.setAttribute('data-theme', t);
+    var label = t === 'dark' ? 'Включить светлую тему' : 'Включить тёмную тему';
+    themeBtn.setAttribute('aria-label', label);
+    themeBtn.setAttribute('title', label);
+    if (metaTheme) metaTheme.setAttribute('content', t === 'dark' ? '#0a1720' : '#edf1f3');
+    if (save) { try { localStorage.setItem('theme', t); } catch (e) {} }
+  }
+  themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    root.classList.add('tx');
+    applyTheme(next, true);
+    setTimeout(function () { root.classList.remove('tx'); }, 400);
+  });
+  applyTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark', false);
+
+  /* ---------- Старт ---------- */
+  showService('install');
+  applyFilter();
+  updatePick();
+  sync();
+  route();
+})();
+</script>
+
+</body></html>
